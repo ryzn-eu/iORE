@@ -1,0 +1,21 @@
+{
+  "name": "iore-utilities",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "dev": "wrangler dev --local",
+    "release": "node deploy.js",
+    "test:ui": "playwright test"
+  },
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@playwright/test": "^1.62.1",
+    "lucide-static": "^1.95.0",
+    "prettier": "^3.10.3",
+    "wrangler": "^4.176.2"
+  },
+  "dependencies": {
+    "jose": "^6.3.1"
+  }
+}

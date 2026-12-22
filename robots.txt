@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ioregreen.it/sitemap.xml
