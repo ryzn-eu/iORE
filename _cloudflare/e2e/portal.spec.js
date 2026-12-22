@@ -19,6 +19,11 @@ test('Public navigation and layout', async ({ page }) => {
     await page.setViewportSize({ width, height: 844 })
     await fits(page)
     await expect(page.locator('.service')).toHaveCount(4)
+    await expect(page.locator('.search')).toBeVisible()
+    const unitsFit = await page.locator('.quantity span').evaluateAll((spans) =>
+      spans.every((span) => span.clientHeight <= Math.ceil(parseFloat(getComputedStyle(span).lineHeight))),
+    )
+    expect(unitsFit).toBe(true)
   }
   await page.setViewportSize({ width: 390, height: 844 })
   await page.locator('#burger').click()

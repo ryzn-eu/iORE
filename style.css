@@ -646,6 +646,10 @@ input:read-only:not([type='checkbox']) {
   padding-block: 0;
   font-size: 14px;
 }
+.quantity span {
+  flex: none;
+  white-space: nowrap;
+}
 .quantity input[type='number'] {
   border: none;
   min-height: 46px;
@@ -1294,8 +1298,18 @@ dialog .note,
   .tools {
     gap: 2px;
   }
-  .search {
-    display: none;
+  .tools .access {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+  }
+  .access span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
   .hero .btn {
     font-size: 12px;
